@@ -1,0 +1,23 @@
+[project]
+name = "duputils"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "osaid",email = "13340411+OmaymaS@users.noreply.github.com"}
+]
+packages = [{include = "duputils", from = "src"}]
+
+
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "~3.12"
+pandas = "^2.3.3"
+
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^7.1.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

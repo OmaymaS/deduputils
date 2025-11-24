@@ -1,0 +1,15 @@
+[
+  {
+    "winner": "a",
+    "losers": [
+      "b",
+      "c"
+    ]
+  },
+  {
+    "winner": "m",
+    "losers": [
+      "n"
+    ]
+  }
+]
