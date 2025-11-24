@@ -16,6 +16,8 @@ from duputils import consolidate_dups, identify_winner_item
 
 ```
 
+### 1- Read input data
+
 ```
 ## read input data 
 
@@ -37,8 +39,11 @@ duplicates_confirmed_list = list(
 
 ```
 
+### 2- Consolidate pairs groups based on the intersections
+
+Notice that here we'll get 3 groups from 7 pairs.
+
 ```
-## consolidate in groups based on the intersections
 
 consolidated_duplicates = consolidate_dups(
     duplicates_groups=duplicates_confirmed_list,
@@ -46,13 +51,16 @@ consolidated_duplicates = consolidate_dups(
 
 > consolidated_duplicates
 
-[['h', 'p', 'q', 'r'], ['a', 'b', 'c', 's'], ['m', 'n']]. ## 3 groups from 7 pairs
+[['h', 'p', 'q', 'r'], ['a', 'b', 'c', 's'], ['m', 'n']]. 
 
 ```
 
+### 3- select winner from each consolidated group.
+
+:warning: the logic of selecting the winner here is a placeholder (taking the minimum value). The real logic is expected to be more complex.
+
 ```
-## select winnder from each consolidated group.
-## the current logic is a placeholder, taking the minimum value. The real logic is expected to be more complex.
+
 
 result = []
 for dup_list in consolidated_duplicates:
